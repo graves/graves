@@ -1,6 +1,6 @@
 ## Marhaba! 😊
 
-I'm Thomas, I like to solve hard problems and reverse engineer software. I currently reside in Philadelphia with my ever troublesome cat, Huma Appeacholnious Abedin 😼. I prefer Nushell and Rust because everything else feels bad to use. I judge you if you don't contribute to open source.
+I'm Thomas, I like to solve hard problems and reverse engineer software. I currently reside in Philadelphia with my ever troublesome cat, Huma Appeacholnious Abedin 😼. I prefer Nushell and Rust because everything else feels bad to use. I'd rather be reading a book. 📕🍏🪱
 
 ### Work I'm especially proud of:
 - 🏥 I'm currently writing code that saves lives at [Bamboo Health](https://bamboohealth.com/).
